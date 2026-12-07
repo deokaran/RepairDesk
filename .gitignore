@@ -1,1 +1,14 @@
-/RepairDesk.class
+# Compiled Java files
+*.class
+
+# Java archives
+*.jar
+
+# VS Code
+.vscode/
+
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
